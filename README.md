@@ -24,7 +24,7 @@ To keep things neat and easy to navigate, the solutions are organized by their d
 
 | Difficulty | Problems Solved | Folder Link |
 | :--- | :---: | :--- |
-| 🟡 Basic | `13` | [Browse](./Basic/) |
+| 🟡 Basic | `14` | [Browse](./Basic/) |
 | 🔴 Medium | `6` | [Browse](./Medium/) |
 | 🔥 Hard | `0` | [Browse](./Hard/) |
 
